@@ -11,7 +11,7 @@ app.get(`/twitter`, (req,res) => {
     res.send("shrvan7x")
 } )
 
-app.get("/login", (req,ress) => {
+app.get("/login", (req,res) => {
     res.send(`<h1>Please login at chai aur code</h1>`)
 })
 
